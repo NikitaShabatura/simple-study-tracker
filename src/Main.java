@@ -1,4 +1,8 @@
 void main() {
+    System.out.println("=== Трекер учёбы ===");
+    System.out.println("Введи данные — я всё посчитаю и подбодрю :)");
+    System.out.println();
+
     Scanner scanner = new Scanner(System.in);
     int min = 0;
     int max = 0;
